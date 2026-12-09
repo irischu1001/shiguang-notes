@@ -1,0 +1,11 @@
+{
+  "name": "拾光手札｜觀影與閱讀紀錄",
+  "short_name": "拾光手札",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f3ed",
+  "theme_color": "#87988b",
+  "description": "個人觀影與閱讀收藏手札",
+  "lang": "zh-TW"
+}
