@@ -1,5 +1,5 @@
 
-const CACHE = 'shiguang-notes-v1';
+const CACHE = 'shiguang-notes-v2';
 
 const CORE = ['./', './index.html'];
 
